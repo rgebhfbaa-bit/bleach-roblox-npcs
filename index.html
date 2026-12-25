@@ -3,27 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>معرض مجسمات NPCs أنمي بليتش — Roblox 3D Showcase</title>
-  <meta name="description" content="معرض تفاعلي ثلاثي الأبعاد لـ 10 مجسمات NPCs مستوحاة من أنمي بليتش ومصممة لروبلوكس باستخدام Blender." />
+  <title>Soul Slayers — معرض مجسمات Roblox 3D (22 NPC)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0a0d12;
-      --surface: #121721;
-      --surface-elevated: #171e2b;
-      --border: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.16);
+      --bg: #090c11;
+      --surface: #111620;
+      --surface-2: #171e2b;
+      --border: rgba(255,255,255,0.08);
+      --border-hi: rgba(255,255,255,0.16);
       --text: #f3f5f8;
-      --text-muted: #98a2b3;
+      --muted: #98a2b3;
       --accent: #e5a93c;
-      --accent-soft: rgba(229, 169, 60, 0.14);
+      --accent-soft: rgba(229,169,60,0.14);
+      --ok: #34d399;
       --radius: 16px;
       --radius-sm: 10px;
-      --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
       background: var(--bg);
@@ -31,544 +29,215 @@
       font-family: 'Tajawal', sans-serif;
       min-height: 100vh;
       overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    body {
       background-image:
-        radial-gradient(ellipse 65% 45% at 50% -10%, rgba(229, 169, 60, 0.10), transparent 65%),
-        radial-gradient(ellipse 50% 40% at 15% 15%, rgba(56, 189, 248, 0.05), transparent 60%);
+        radial-gradient(ellipse 65% 45% at 50% -10%, rgba(229,169,60,0.09), transparent 65%),
+        radial-gradient(ellipse 45% 40% at 15% 12%, rgba(45,212,191,0.05), transparent 60%);
     }
-
     .mono { font-family: 'JetBrains Mono', monospace; direction: ltr; unicode-bidi: embed; }
     .latin { font-family: 'Space Grotesk', sans-serif; direction: ltr; unicode-bidi: embed; }
+    .wrap { max-width: 1380px; margin: 0 auto; padding: 24px 22px 56px; }
 
-    .container {
-      max-width: 1360px;
-      margin: 0 auto;
-      padding: 28px 24px 56px;
-    }
-
-    /* Header */
     header {
       display: flex;
       flex-wrap: wrap;
-      align-items: flex-end;
       justify-content: space-between;
-      gap: 20px;
-      margin-bottom: 24px;
-      padding-bottom: 20px;
+      align-items: flex-end;
+      gap: 18px;
+      padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
     }
-
-    .brand-title h1 {
-      font-size: clamp(1.65rem, 3vw, 2.35rem);
+    header h1 {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
       font-weight: 800;
-      letter-spacing: -0.01em;
       line-height: 1.18;
       margin-bottom: 6px;
     }
-
-    .brand-title p {
-      color: var(--text-muted);
-      font-size: 0.98rem;
-      max-width: 640px;
-    }
-
-    .btn-zip {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: var(--accent);
-      color: #0b0e13;
-      text-decoration: none;
-      font-weight: 800;
-      font-size: 0.92rem;
-      padding: 10px 16px;
-      border-radius: 10px;
-      white-space: nowrap;
-      transition: transform 0.14s ease, filter 0.14s ease;
-    }
-    .btn-zip:hover { filter: brightness(1.08); transform: translateY(-1px); }
-
-    .summary-metrics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .metric-pill {
+    header p { color: var(--muted); font-size: 0.96rem; max-width: 680px; }
+    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .pill {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      padding: 8px 14px;
+      padding: 8px 13px;
       display: flex;
       flex-direction: column;
-      min-width: 106px;
+      min-width: 96px;
+    }
+    .pill .v { font-family: 'Space Grotesk', sans-serif; font-size: 1.08rem; font-weight: 700; direction: ltr; text-align: right; }
+    .pill .l { font-size: 0.76rem; color: var(--muted); }
+    .btn-zip {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--accent); color: #0b0e13; text-decoration: none;
+      font-weight: 800; font-size: 0.94rem; padding: 11px 18px; border-radius: 10px;
+      white-space: nowrap; transition: transform 0.14s ease, filter 0.14s ease;
+    }
+    .btn-zip:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+    /* Pack Switcher Tabs */
+    .pack-tabs {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px;
+    }
+    .pack-tab {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 12px; padding: 10px 18px; cursor: pointer;
+      font-family: 'Tajawal', sans-serif; font-size: 0.96rem; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 9px; transition: all 0.16s ease;
+    }
+    .pack-tab:hover { color: var(--text); border-color: var(--border-hi); }
+    .pack-tab.active {
+      background: var(--accent-soft); color: var(--accent);
+      border-color: rgba(229,169,60,0.45);
+    }
+    .count-tag {
+      background: rgba(255,255,255,0.08); color: inherit; border-radius: 999px;
+      padding: 1px 8px; font-size: 0.78rem;
     }
 
-    .metric-pill .val {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--text);
-      direction: ltr;
-      text-align: right;
-    }
-
-    .metric-pill .lbl {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
-
-    /* Main Stage Grid */
-    .stage-layout {
+    /* Stage */
+    .stage-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.85fr);
-      gap: 20px;
-      margin-bottom: 28px;
+      gap: 18px;
+      margin-bottom: 26px;
     }
-
-    @media (max-width: 980px) {
-      .stage-layout {
-        grid-template-columns: 1fr;
-      }
-    }
+    @media (max-width: 980px) { .stage-grid { grid-template-columns: 1fr; } }
 
     .viewer-card {
       position: relative;
       background: linear-gradient(180deg, #131924 0%, #0d1118 100%);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      box-shadow: var(--shadow);
       overflow: hidden;
       min-height: 500px;
-      display: flex;
-      flex-direction: column;
+      display: flex; flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
     }
-
-    #canvas-wrap {
-      position: relative;
-      flex: 1;
-      min-height: 460px;
-      cursor: grab;
-      user-select: none;
-    }
+    #canvas-wrap { position: relative; flex: 1; min-height: 455px; cursor: grab; }
     #canvas-wrap:active { cursor: grabbing; }
-    #canvas-wrap canvas {
-      display: block;
-      width: 100% !important;
-      height: 100% !important;
+    #canvas-wrap canvas { display: block; width: 100% !important; height: 100% !important; }
+    .overlay-top {
+      position: absolute; top: 14px; right: 14px; left: 14px;
+      display: flex; justify-content: space-between; align-items: center;
+      pointer-events: none; z-index: 4; gap: 8px; flex-wrap: wrap;
     }
-
-    .viewer-overlay-top {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      left: 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      pointer-events: none;
-      z-index: 4;
-      gap: 8px;
-      flex-wrap: wrap;
+    .v-badge {
+      background: rgba(11,15,22,0.82); backdrop-filter: blur(8px);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 13px; font-size: 0.82rem; font-weight: 600;
+      display: inline-flex; align-items: center; gap: 7px;
     }
-
-    .viewer-badge {
-      pointer-events: auto;
-      background: rgba(12, 16, 23, 0.78);
-      backdrop-filter: blur(10px);
-      border: 1px solid var(--border);
-      color: var(--text);
-      border-radius: 999px;
-      padding: 6px 13px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; padding: 11px 14px; border-top: 1px solid var(--border);
+      background: rgba(10,13,19,0.92);
     }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      display: inline-block;
+    .btn-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tbtn {
+      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 11px; font-family: 'Tajawal', sans-serif;
+      font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all 0.14s ease;
     }
-
-    .viewer-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 12px 14px;
-      border-top: 1px solid var(--border);
-      background: rgba(11, 14, 20, 0.88);
-    }
-
-    .tool-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .tool-btn {
-      background: var(--surface-elevated);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 12px;
-      font-family: 'Tajawal', sans-serif;
-      font-size: 0.84rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
-    .tool-btn:hover {
-      color: var(--text);
-      border-color: var(--border-strong);
-      background: #1f293b;
-    }
-
-    .tool-btn.active {
-      color: #0b0e13;
-      background: var(--accent);
-      border-color: var(--accent);
-      font-weight: 700;
-    }
-
-    .hint-text {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
-
-    .fallback-img {
-      position: absolute;
-      inset: 0;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 10px;
-      padding: 20px;
-      background: #0e131b;
-    }
-    .fallback-img img {
-      max-height: 82%;
-      max-width: 82%;
-      object-fit: contain;
-      filter: drop-shadow(0 18px 28px rgba(0,0,0,0.6));
-    }
-
-    /* Inspector Panel */
-    .inspector {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-      box-shadow: var(--shadow);
-    }
-
-    .inspector-head {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .inspector-eyebrow {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 0.82rem;
-      color: var(--text-muted);
-    }
-
-    .faction-tag {
-      background: rgba(255,255,255,0.06);
-      border: 1px solid var(--border);
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .inspector-head h2 {
-      font-size: 1.55rem;
-      font-weight: 800;
-      line-height: 1.25;
-    }
-
-    .inspector-head .en-sub {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-
-    .stat-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-    }
-
-    .stat-box {
-      background: rgba(255,255,255,0.025);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 10px 12px;
-    }
-
-    .stat-box .k {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      margin-bottom: 3px;
-    }
-
-    .stat-box .v {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .dialogue-box {
-      background: rgba(229, 169, 60, 0.06);
-      border: 1px solid rgba(229, 169, 60, 0.2);
-      border-radius: var(--radius-sm);
-      padding: 12px 14px;
-    }
-
-    .dialogue-box .k {
-      font-size: 0.76rem;
-      color: var(--accent);
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .dialogue-box p {
-      font-size: 0.94rem;
-      line-height: 1.55;
-      color: #e9edf3;
-    }
-
-    .actions-row {
-      margin-top: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .btn-primary {
-      width: 100%;
-      padding: 12px 16px;
-      border-radius: 10px;
-      border: none;
-      background: var(--accent);
-      color: #0b0e13;
-      font-family: 'Tajawal', sans-serif;
-      font-size: 0.98rem;
-      font-weight: 800;
-      cursor: pointer;
-      transition: transform 0.14s ease, filter 0.14s ease;
-    }
-
-    .btn-primary:hover {
-      filter: brightness(1.08);
-      transform: translateY(-1px);
-    }
-
-    .file-meta {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      text-align: center;
-    }
-
-    /* Filter Bar */
-    .gallery-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      margin-bottom: 16px;
-    }
-
-    .gallery-header h3 {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-btn {
-      background: var(--surface);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 6px 14px;
-      font-family: 'Tajawal', sans-serif;
-      font-size: 0.86rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
-    .filter-btn:hover {
-      color: var(--text);
-      border-color: var(--border-strong);
-    }
-
-    .filter-btn.active {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: rgba(229, 169, 60, 0.45);
-    }
-
-    /* Gallery Grid */
-    .npc-grid {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    @media (max-width: 1180px) {
-      .npc-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    }
-    @media (max-width: 900px) {
-      .npc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
-    @media (max-width: 600px) {
-      .npc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-
-    .npc-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
-      display: flex;
-      flex-direction: column;
-      text-align: right;
-    }
-
-    .npc-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
-      background: var(--surface-elevated);
-    }
-
-    .npc-card.selected {
-      border-color: var(--accent);
-      background: #1a2130;
-      box-shadow: 0 0 0 1px rgba(229, 169, 60, 0.35), 0 12px 28px rgba(0,0,0,0.35);
-    }
-
-    .card-thumb {
-      position: relative;
-      aspect-ratio: 1 / 1.05;
-      background: radial-gradient(circle at 50% 60%, #1d2535 0%, #0d1118 82%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 8px;
-      overflow: hidden;
-    }
-
-    .card-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      transition: transform 0.24s ease;
-    }
-
-    .npc-card:hover .card-thumb img {
-      transform: scale(1.05);
-    }
-
-    .card-index {
-      position: absolute;
-      top: 8px;
-      right: 8px;
-      background: rgba(10, 13, 18, 0.78);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 2px 7px;
-      font-size: 0.72rem;
-      color: var(--text-muted);
-    }
-
-    .card-body {
-      padding: 11px 12px 13px;
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-
-    .card-body .title {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--text);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .card-body .sub {
-      font-size: 0.77rem;
-      color: var(--text-muted);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 6px;
-    }
-
-    /* Footer note */
-    .export-note {
-      margin-top: 28px;
-      padding: 16px 20px;
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-    .export-note strong { color: var(--text); }
-
+    .tbtn:hover { color: var(--text); border-color: var(--border-hi); }
+    .tbtn.active { background: var(--accent); color: #0b0e13; border-color: var(--accent); font-weight: 800; }
     .loading-pill {
-      position: absolute;
-      bottom: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: rgba(10, 13, 18, 0.86);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      z-index: 5;
-      display: none;
+      position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+      background: rgba(10,13,18,0.88); border: 1px solid var(--border);
+      color: var(--text); padding: 6px 14px; border-radius: 999px; font-size: 0.82rem;
+      z-index: 6; display: none;
     }
-  </style>
+    .fallback-img {
+      position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+      flex-direction: column; gap: 10px; background: #0d121a;
+    }
+    .fallback-img img { max-height: 82%; max-width: 82%; object-fit: contain; }
 
+    /* Inspector */
+    .inspector {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; display: flex; flex-direction: column; gap: 14px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    }
+    .insp-head { border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+    .insp-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); margin-bottom: 5px; }
+    .tag-ok { color: var(--ok); background: rgba(52,211,153,0.1); border: 1px solid rgba(52,211,153,0.28); border-radius: 999px; padding: 2px 9px; font-weight: 700; font-size: 0.74rem; }
+    .insp-head h2 { font-size: 1.5rem; font-weight: 800; line-height: 1.2; }
+    .insp-head .en { font-size: 0.9rem; color: var(--muted); margin-top: 2px; }
+
+    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .stat {
+      background: rgba(255,255,255,0.025); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 9px 11px;
+    }
+    .stat .k { font-size: 0.74rem; color: var(--muted); margin-bottom: 2px; }
+    .stat .v { font-size: 0.94rem; font-weight: 700; }
+
+    .chip-box {
+      background: rgba(255,255,255,0.02); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 10px 12px;
+    }
+    .chip-box .k { font-size: 0.74rem; color: var(--muted); margin-bottom: 6px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .chip {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px;
+      padding: 2px 7px; font-size: 0.73rem; color: #dbe2ed;
+    }
+
+    .insp-actions { margin-top: auto; display: flex; flex-direction: column; gap: 7px; }
+    .btn-dl {
+      display: block; text-align: center; text-decoration: none;
+      width: 100%; padding: 11px 14px; border-radius: 10px;
+      background: var(--accent); color: #0b0e13; font-weight: 800; font-size: 0.95rem;
+      transition: filter 0.14s ease;
+    }
+    .btn-dl:hover { filter: brightness(1.08); }
+    .btn-dl-sec {
+      display: block; text-align: center; text-decoration: none;
+      width: 100%; padding: 9px 14px; border-radius: 10px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      color: var(--text); font-weight: 600; font-size: 0.86rem;
+    }
+    .btn-dl-sec:hover { border-color: var(--border-hi); }
+
+    /* Gallery */
+    .gal-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .gal-head h3 { font-size: 1.18rem; font-weight: 700; }
+    .grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;
+    }
+    @media (max-width: 1100px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 700px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      overflow: hidden; cursor: pointer; text-align: right; display: flex; flex-direction: column;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--border-hi); background: var(--surface-2); }
+    .card.active { border-color: var(--accent); background: #1a2130; box-shadow: 0 0 0 1px rgba(229,169,60,0.35); }
+    .thumb {
+      position: relative; aspect-ratio: 1 / 1.04;
+      background: radial-gradient(circle at 50% 60%, #1d2535 0%, #0d1118 84%);
+      padding: 8px; display: flex; align-items: center; justify-content: center;
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: contain; }
+    .idx {
+      position: absolute; top: 8px; right: 8px; background: rgba(10,13,18,0.82);
+      border: 1px solid var(--border); border-radius: 6px; padding: 2px 7px; font-size: 0.72rem; color: var(--muted);
+    }
+    .c-body { padding: 11px 12px 13px; }
+    .c-title { font-size: 0.95rem; font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .c-sub { display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--muted); margin-top: 3px; }
+
+    footer {
+      margin-top: 28px; padding: 14px 18px; border-radius: var(--radius-sm);
+      background: var(--surface); border: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+      font-size: 0.86rem; color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 700; }
+  </style>
   <script type="importmap">
   {
     "imports": {
@@ -579,125 +248,113 @@
   </script>
 </head>
 <body>
-  <div class="container">
+  <div class="wrap">
     <header>
-      <div class="brand-title">
-        <h1>مجسمات NPCs أنمي بليتش لروبلوكس</h1>
-        <p>10 مجسمات ثلاثية الأبعاد مُنشأة بالكامل عبر Blender 4.0 وجاهزة للاستيراد داخل Roblox Studio بصيغ GLB و OBJ و Blend.</p>
+      <div>
+        <h1>Soul Slayers — معرض مجسمات Roblox 3D</h1>
+        <p>حزمة الإنتاج الجديدة (12 مجسم R6 مع Armature + Motor6D + Textures منفصلة + حركات Idle/Walk/Run/Attack) بالإضافة إلى الحزمة الأولى (10 مجسمات).</p>
       </div>
-      <div class="summary-metrics">
-        <div class="metric-pill">
-          <span class="val">10</span>
-          <span class="lbl">مجسم NPC</span>
-        </div>
-        <div class="metric-pill">
-          <span class="val">31,796</span>
-          <span class="lbl">إجمالي المثلثات</span>
-        </div>
-        <div class="metric-pill">
-          <span class="val">1227.6 KB</span>
-          <span class="lbl">حجم GLB الكلي</span>
-        </div>
-        <a class="btn-zip" href="./bleach_roblox_npcs.zip" download="bleach_roblox_npcs.zip">تحميل الكل (ZIP)</a>
+      <div class="header-actions">
+        <div class="pill"><span class="v" id="stat-count">12</span><span class="l">مجسم</span></div>
+        <div class="pill"><span class="v" id="stat-tris">21,632</span><span class="l">إجمالي المثلثات</span></div>
+        <a class="btn-zip" id="top-zip" href="./SoulSlayers_Assets_Antigravity_Build.zip" download>تحميل Soul Slayers (ZIP)</a>
       </div>
     </header>
 
-    <section class="stage-layout">
+    <div class="pack-tabs">
+      <button class="pack-tab active" data-pack="ss">
+        <span>Soul Slayers — حزمة R6 الإنتاجية</span>
+        <span class="count-tag latin">12</span>
+      </button>
+      <button class="pack-tab" data-pack="v1">
+        <span>الحزمة الأولى — NPCs</span>
+        <span class="count-tag latin">10</span>
+      </button>
+    </div>
+
+    <section class="stage-grid">
       <div class="viewer-card">
-        <div class="viewer-overlay-top">
-          <div class="viewer-badge">
-            <span class="dot" id="stage-dot"></span>
-            <span id="stage-name">متدرب شينيغامي</span>
-          </div>
-          <div class="viewer-badge mono" id="stage-poly">3,000 tris · 116 KB</div>
+        <div class="overlay-top">
+          <div class="v-badge"><span class="dot" id="stage-dot"></span><span id="stage-name">Fishbone D</span></div>
+          <div class="v-badge mono" id="stage-poly">2,056 tris · 1 Mat</div>
         </div>
         <div id="canvas-wrap">
-          <div class="fallback-img" id="fallback-box">
-            <img id="fallback-render" alt="NPC preview" />
-            <span class="hint-text">عرض صورة الرندر المباشرة من Blender (تعذّر تحميل WebGL).</span>
-          </div>
-          <div class="loading-pill" id="loading-pill">جاري تحميل المجسم ثلاثي الأبعاد…</div>
+          <div class="fallback-img" id="fallback-box"><img id="fallback-render" alt="NPC preview" /></div>
+          <div class="loading-pill" id="loading-pill">جاري تحميل المجسم…</div>
         </div>
-        <div class="viewer-toolbar">
-          <div class="tool-group">
-            <button class="tool-btn active" id="btn-rotate">دوران تلقائي</button>
-            <button class="tool-btn" id="btn-wire">شبكة هندسية</button>
-            <button class="tool-btn" id="btn-light">الإضاءة: استوديو</button>
-            <button class="tool-btn" id="btn-reset">إعادة الكاميرا</button>
+        <div class="toolbar">
+          <div class="btn-row" id="anim-bar"></div>
+          <div class="btn-row">
+            <button class="tbtn active" id="btn-rotate">دوران تلقائي</button>
+            <button class="tbtn" id="btn-wire">شبكة هندسية</button>
+            <button class="tbtn" id="btn-reset">إعادة الكاميرا</button>
           </div>
-          <span class="hint-text">اسحب للتدوير 360° · العجلة للتقريب</span>
         </div>
       </div>
 
       <aside class="inspector">
-        <div class="inspector-head">
-          <div class="inspector-eyebrow">
-            <span class="mono" id="insp-id">NPC #01</span>
-            <span class="faction-tag" id="insp-faction">مجتمع الأرواح</span>
+        <div class="insp-head">
+          <div class="insp-meta">
+            <span class="mono" id="insp-id">ASSET #01</span>
+            <span class="tag-ok" id="insp-status">Blender PASS</span>
           </div>
-          <h2 id="insp-name-ar">متدرب شينيغامي</h2>
-          <div class="en-sub latin" id="insp-name-en">Shinigami Trainee</div>
+          <h2 id="insp-ar">فيشبون دي</h2>
+          <div class="en latin" id="insp-en">Fishbone D</div>
         </div>
 
         <div class="stat-grid">
-          <div class="stat-box">
-            <div class="k">الدور في الماب</div>
-            <div class="v" id="insp-role">مهمات / تدريب</div>
-          </div>
-          <div class="stat-box">
-            <div class="k">المستوى المقترح</div>
-            <div class="v latin" id="insp-tier">Starter</div>
-          </div>
-          <div class="stat-box">
-            <div class="k">نقاط الصحة (HP)</div>
-            <div class="v latin" id="insp-hp">150</div>
-          </div>
-          <div class="stat-box">
-            <div class="k">الـ Vertices</div>
-            <div class="v latin" id="insp-verts">1,590</div>
-          </div>
+          <div class="stat"><div class="k">الفصيل</div><div class="v" id="insp-faction">هولو</div></div>
+          <div class="stat"><div class="k">الـRig</div><div class="v latin" id="insp-rig">R6_Combat</div></div>
+          <div class="stat"><div class="k">المثلثات</div><div class="v latin" id="insp-tris">2,056</div></div>
+          <div class="stat"><div class="k">المواد (Draw Calls)</div><div class="v latin" id="insp-mats">1</div></div>
         </div>
 
-        <div class="stat-box">
-          <div class="k">المكان المقترح داخل ماب Roblox</div>
-          <div class="v" id="insp-zone">أكاديمية الشينيغامي (سيرييتي)</div>
+        <div class="chip-box" id="parts-box">
+          <div class="k">أجزاء الجسم القياسية (R6 Parts)</div>
+          <div class="chips" id="insp-parts"></div>
         </div>
 
-        <div class="dialogue-box">
-          <div class="k">مثال حوار NPC داخل اللعبة</div>
-          <p id="insp-dialogue"></p>
+        <div class="chip-box" id="motor-box">
+          <div class="k">وصلات Motor6D الموثّقة</div>
+          <div class="chips" id="insp-motors"></div>
         </div>
 
-        <div class="actions-row">
-          <button class="btn-primary" id="btn-download">تحميل ملف GLB مباشرة</button>
-          <div class="file-meta mono" id="insp-filename">01_shinigami_trainee.glb</div>
+        <div class="insp-actions">
+          <a class="btn-dl" id="btn-dl-glb" href="#" download>تحميل هذا المجسم (.glb)</a>
+          <a class="btn-dl-sec" id="btn-dl-zip" href="./SoulSlayers_Assets_Antigravity_Build.zip" download>تحميل الحزمة الكاملة (ZIP — .blend + .fbx + .glb + Textures)</a>
         </div>
       </aside>
     </section>
 
     <section>
-      <div class="gallery-header">
-        <h3>اختر مجسماً لمعاينته</h3>
-        <div class="filters" id="filter-bar">
-          <button class="filter-btn active" data-faction="all">الكل (10)</button>
-          <button class="filter-btn" data-faction="Soul Society">مجتمع الأرواح (4)</button>
-          <button class="filter-btn" data-faction="Hueco Mundo">هويكو موندو (3)</button>
-          <button class="filter-btn" data-faction="Wandenreich">الكوينشي (1)</button>
-          <button class="filter-btn" data-faction="Other">مستقل وتاجر (2)</button>
-        </div>
-      </div>
-      <div class="npc-grid" id="npc-grid"></div>
+      <div class="gal-head"><h3 id="gal-title">مجسمات Soul Slayers (12 مجسمًا مستقلًا)</h3></div>
+      <div class="grid" id="npc-grid"></div>
     </section>
 
-    <footer class="export-note">
-      <div><strong>تحميل كامل:</strong> <a href="./bleach_roblox_npcs.zip" download style="color:var(--accent);font-weight:700;">bleach_roblox_npcs.zip</a> (GLB + OBJ + Blend + Renders)</div>
-      <div>يشمل مجلدات <span class="mono">models/glb</span> و <span class="mono">models/obj</span> و <span class="mono">models/blend</span> و <span class="mono">renders</span></div>
+    <footer>
+      <div>تقرير الفحص الفني: <a href="./soul_slayers/ANTIGRAVITY_ASSET_REPORT.md" target="_blank">ANTIGRAVITY_ASSET_REPORT.md</a></div>
+      <div>ملف Manifest: <a href="./soul_slayers/manifest.json" target="_blank">manifest.json</a></div>
+      <div>المستودع: <a href="https://github.com/rgebhfbaa-bit/bleach-roblox-npcs" target="_blank">GitHub</a></div>
     </footer>
   </div>
 
   <script>
-    const NPCS = [{"slug": "01_shinigami_trainee", "name_en": "Shinigami Trainee", "name_ar": "متدرب شينيغامي", "faction": "Soul Society", "vertices": 1590, "triangles": 3000, "glb_bytes": 118892, "glb": "01_shinigami_trainee.glb", "obj": "01_shinigami_trainee.obj", "blend": "01_shinigami_trainee.blend", "render": "01_shinigami_trainee.png", "role_ar": "مهمات / تدريب", "role_en": "Quest / Trainee", "zone_ar": "أكاديمية الشينيغامي (سيرييتي)", "tier": "Starter", "hp": 150, "dialogue": "تريد تصير شينيغامي؟ أمسك السيف الخشبي وأكمل التدريب الأول قبل لا أختبرك!", "accent": "#d9a441", "faction_ar": "مجتمع الأرواح", "glb_url": "./models/glb/01_shinigami_trainee.glb", "render_src": "./renders/01_shinigami_trainee.png"}, {"slug": "02_gotei_captain", "name_en": "Gotei 13 Captain", "name_ar": "قائد فرقة - غوتيه 13", "faction": "Soul Society", "vertices": 1918, "triangles": 3632, "glb_bytes": 152532, "glb": "02_gotei_captain.glb", "obj": "02_gotei_captain.obj", "blend": "02_gotei_captain.blend", "render": "02_gotei_captain.png", "role_ar": "زعيم فرقة / مدرب مهارات", "role_en": "Captain / Trainer", "zone_ar": "مقر الفرقة (الغوتيه 13)", "tier": "Boss", "hp": 2500, "dialogue": "هل لديك القوة الكافية لإيقاظ البانكاي؟ أثبت جدارتك أمام قائد الفرقة.", "accent": "#e5e7eb", "faction_ar": "مجتمع الأرواح", "glb_url": "./models/glb/02_gotei_captain.glb", "render_src": "./renders/02_gotei_captain.png"}, {"slug": "03_gotei_lieutenant", "name_en": "Gotei 13 Lieutenant", "name_ar": "نائب قائد فرقة", "faction": "Soul Society", "vertices": 1826, "triangles": 3464, "glb_bytes": 135756, "glb": "03_gotei_lieutenant.glb", "obj": "03_gotei_lieutenant.obj", "blend": "03_gotei_lieutenant.blend", "render": "03_gotei_lieutenant.png", "role_ar": "مقاتل / مهمات متقدمة", "role_en": "Lieutenant / Combat", "zone_ar": "ساحة التدريب العليا", "tier": "Elite", "hp": 950, "dialogue": "وصلتنا إشارة هولو قرب البوابة الشمالية. تحرّك بسرعة قبل فوات الأوان!", "accent": "#dc4a46", "faction_ar": "مجتمع الأرواح", "glb_url": "./models/glb/03_gotei_lieutenant.glb", "render_src": "./renders/03_gotei_lieutenant.png"}, {"slug": "04_hollow_basic", "name_en": "Basic Hollow", "name_ar": "هولو عادي", "faction": "Hueco Mundo", "vertices": 1648, "triangles": 3148, "glb_bytes": 113312, "glb": "04_hollow_basic.glb", "obj": "04_hollow_basic.obj", "blend": "04_hollow_basic.blend", "render": "04_hollow_basic.png", "role_ar": "عدو عادي", "role_en": "Hostile Mob", "zone_ar": "صحراء هويكو موندو / عالم الأحياء", "tier": "Mob", "hp": 320, "dialogue": "غووورر... طاقة روحية لذيذة تقترب!", "accent": "#ef4444", "faction_ar": "هويكو موندو", "glb_url": "./models/glb/04_hollow_basic.glb", "render_src": "./renders/04_hollow_basic.png"}, {"slug": "05_menos_grande", "name_en": "Menos Grande", "name_ar": "مينوس غراندي (جيليان)", "faction": "Hueco Mundo", "vertices": 948, "triangles": 1796, "glb_bytes": 71996, "glb": "05_menos_grande.glb", "obj": "05_menos_grande.obj", "blend": "05_menos_grande.blend", "render": "05_menos_grande.png", "role_ar": "بوس عالم عملاق", "role_en": "World Boss", "zone_ar": "فالق الغارغانتا - هويكو موندو", "tier": "Raid Boss", "hp": 8000, "dialogue": "(زئير عميق يهز السماء — استعد لتفادي شعاع السيرو!)", "accent": "#f59e0b", "faction_ar": "هويكو موندو", "glb_url": "./models/glb/05_menos_grande.glb", "render_src": "./renders/05_menos_grande.png"}, {"slug": "06_arrancar_espada", "name_en": "Arrancar Espada", "name_ar": "أرانكار / إسبادا", "faction": "Hueco Mundo", "vertices": 1826, "triangles": 3484, "glb_bytes": 135536, "glb": "06_arrancar_espada.glb", "obj": "06_arrancar_espada.obj", "blend": "06_arrancar_espada.blend", "render": "06_arrancar_espada.png", "role_ar": "بوس / خصم إسبادا", "role_en": "Espada Boss", "zone_ar": "قصر لاس نوتشيس", "tier": "Boss", "hp": 3200, "dialogue": "شينيغامي ضعيف... لا تستحق حتى أن أستلّ الزانباكتو ضدك.", "accent": "#cbd5e1", "faction_ar": "هويكو موندو", "glb_url": "./models/glb/06_arrancar_espada.glb", "render_src": "./renders/06_arrancar_espada.png"}, {"slug": "07_quincy_archer", "name_en": "Quincy Archer", "name_ar": "كوينشي - رامي سهام", "faction": "Wandenreich", "vertices": 1586, "triangles": 3008, "glb_bytes": 123604, "glb": "07_quincy_archer.glb", "obj": "07_quincy_archer.obj", "blend": "07_quincy_archer.blend", "render": "07_quincy_archer.png", "role_ar": "مقاتل بعيد المدى", "role_en": "Ranged NPC", "zone_ar": "برج الكوينشي / المدينة الليلية", "tier": "Elite", "hp": 780, "dialogue": "سهام الريشي لا تخطئ هدفها. تراجع إن لم تكن مستعداً للمواجهة.", "accent": "#38bdf8", "faction_ar": "الكوينشي", "glb_url": "./models/glb/07_quincy_archer.glb", "render_src": "./renders/07_quincy_archer.png"}, {"slug": "08_visored_fighter", "name_en": "Visored Fighter", "name_ar": "فايزورد", "faction": "Rogue", "vertices": 1850, "triangles": 3508, "glb_bytes": 133332, "glb": "08_visored_fighter.glb", "obj": "08_visored_fighter.obj", "blend": "08_visored_fighter.blend", "render": "08_visored_fighter.png", "role_ar": "مدرب قناع الهولو", "role_en": "Mask Trainer", "zone_ar": "المخزن السري المهجور", "tier": "Elite", "hp": 1400, "dialogue": "إذا تريد تسيطر على الهولو الي بداخلك، لازم تقاتلني وانت لابس القناع.", "accent": "#eab308", "faction_ar": "فايزورد / مستقل", "glb_url": "./models/glb/08_visored_fighter.glb", "render_src": "./renders/08_visored_fighter.png"}, {"slug": "09_zanpakuto_merchant", "name_en": "Zanpakuto Merchant", "name_ar": "تاجر زانباكتو", "faction": "Merchant", "vertices": 1592, "triangles": 3008, "glb_bytes": 124988, "glb": "09_zanpakuto_merchant.glb", "obj": "09_zanpakuto_merchant.obj", "blend": "09_zanpakuto_merchant.blend", "render": "09_zanpakuto_merchant.png", "role_ar": "تاجر / تطوير أسلحة", "role_en": "Shop / Upgrades", "zone_ar": "متجر الحلوى السري", "tier": "Merchant", "hp": 500, "dialogue": "أهلاً أهلاً! عندي لك أدوات نادرة ولفائف تطوير للزانباكتو بأسعار ممتازة.", "accent": "#34d399", "faction_ar": "تاجر", "glb_url": "./models/glb/09_zanpakuto_merchant.glb", "render_src": "./renders/09_zanpakuto_merchant.png"}, {"slug": "10_soul_gate_sentinel", "name_en": "Soul Gate Sentinel", "name_ar": "حارس بوابة مجتمع الأرواح", "faction": "Soul Society", "vertices": 1974, "triangles": 3748, "glb_bytes": 147120, "glb": "10_soul_gate_sentinel.glb", "obj": "10_soul_gate_sentinel.obj", "blend": "10_soul_gate_sentinel.blend", "render": "10_soul_gate_sentinel.png", "role_ar": "حارس بوابة", "role_en": "Gate Guard", "zone_ar": "بوابة سيرييتي الرئيسية", "tier": "Guard", "hp": 1100, "dialogue": "توقّف! الدخول إلى مجتمع الأرواح مسموح فقط لأصحاب الشارة الرسمية.", "accent": "#f59e0b", "faction_ar": "مجتمع الأرواح", "glb_url": "./models/glb/10_soul_gate_sentinel.glb", "render_src": "./renders/10_soul_gate_sentinel.png"}];
-    const EMBEDDED = false;
+    const PACKS = {
+      ss: {
+        title: "مجسمات Soul Slayers (12 مجسمًا مستقلًا)",
+        zip: "./SoulSlayers_Assets_Antigravity_Build.zip",
+        zipLabel: "تحميل Soul Slayers (ZIP)",
+        totalTris: 21632,
+        items: [{"slug": "01_Fishbone_D", "name_en": "Fishbone D", "name_ar": "فيشبون دي", "faction": "Hollow", "faction_ar": "هولو", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 1132, "triangles": 2056, "min_z": 0.1115, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/01_Fishbone_D.glb", "glb_name": "01_Fishbone_D.glb", "glb_bytes": 138752, "fbx_bytes": 423756, "preview": "./soul_slayers/previews/01_Fishbone_D.png", "accent": "#e07a5f", "badge": "R6 · 1 Mat"}, {"slug": "02_Shrieker_Hollow", "name_en": "Shrieker Hollow", "name_ar": "شريكر هولو", "faction": "Hollow", "faction_ar": "هولو", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 876, "triangles": 1576, "min_z": 0.1115, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/02_Shrieker_Hollow.glb", "glb_name": "02_Shrieker_Hollow.glb", "glb_bytes": 92072, "fbx_bytes": 416476, "preview": "./soul_slayers/previews/02_Shrieker_Hollow.png", "accent": "#e07a5f", "badge": "R6 · 1 Mat"}, {"slug": "03_Adjuchas_Beast", "name_en": "Adjuchas Beast", "name_ar": "أدجوتشاس وحشي", "faction": "Hollow", "faction_ar": "هولو", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 920, "triangles": 1652, "min_z": 0.1115, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/03_Adjuchas_Beast.glb", "glb_name": "03_Adjuchas_Beast.glb", "glb_bytes": 95964, "fbx_bytes": 417452, "preview": "./soul_slayers/previews/03_Adjuchas_Beast.png", "accent": "#e07a5f", "badge": "R6 · 1 Mat"}, {"slug": "04_Gillian_Menos_Grande", "name_en": "Gillian Menos Grande", "name_ar": "جيليان مينوس غراندي (بوس)", "faction": "Boss", "faction_ar": "بوس (Menos)", "rig_type": "R6_Boss_Articulated", "is_boss": true, "materials": 1, "vertices": 756, "triangles": 1396, "min_z": 0.0139, "actions": ["Idle", "Walk", "Attack"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/04_Gillian_Menos_Grande.glb", "glb_name": "04_Gillian_Menos_Grande.glb", "glb_bytes": 119652, "fbx_bytes": 409228, "preview": "./soul_slayers/previews/04_Gillian_Menos_Grande.png", "accent": "#f59e0b", "badge": "Boss Rig"}, {"slug": "05_Numeron_Arrancar", "name_en": "Numeron Arrancar", "name_ar": "نوميرون أرانكار", "faction": "Arrancar", "faction_ar": "أرانكار", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 1094, "triangles": 1996, "min_z": 0.0881, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/05_Numeron_Arrancar.glb", "glb_name": "05_Numeron_Arrancar.glb", "glb_bytes": 136452, "fbx_bytes": 423420, "preview": "./soul_slayers/previews/05_Numeron_Arrancar.png", "accent": "#cbd5e1", "badge": "R6 · 1 Mat"}, {"slug": "06_Fraccion_Elite", "name_en": "Fraccion Elite", "name_ar": "فراسيون نخبوي", "faction": "Arrancar", "faction_ar": "أرانكار", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 1026, "triangles": 1904, "min_z": 0.0881, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/06_Fraccion_Elite.glb", "glb_name": "06_Fraccion_Elite.glb", "glb_bytes": 138284, "fbx_bytes": 421180, "preview": "./soul_slayers/previews/06_Fraccion_Elite.png", "accent": "#cbd5e1", "badge": "R6 · 1 Mat"}, {"slug": "07_Sternritter_Elite", "name_en": "Sternritter Elite", "name_ar": "شتيرنريتر نخبوي", "faction": "Quincy", "faction_ar": "كوينشي", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 900, "triangles": 1668, "min_z": 0.1035, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/07_Sternritter_Elite.glb", "glb_name": "07_Sternritter_Elite.glb", "glb_bytes": 128516, "fbx_bytes": 416140, "preview": "./soul_slayers/previews/07_Sternritter_Elite.png", "accent": "#60a5fa", "badge": "R6 · 1 Mat"}, {"slug": "08_Visored_Elite", "name_en": "Visored Elite", "name_ar": "فايزورد نخبوي", "faction": "Visored", "faction_ar": "فايزورد", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 1158, "triangles": 2148, "min_z": 0.0881, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/08_Visored_Elite.glb", "glb_name": "08_Visored_Elite.glb", "glb_bytes": 146280, "fbx_bytes": 425980, "preview": "./soul_slayers/previews/08_Visored_Elite.png", "accent": "#eab308", "badge": "R6 · 1 Mat"}, {"slug": "09_Rukongai_Bandit", "name_en": "Rukongai Bandit", "name_ar": "قاطع طريق روكونغاي", "faction": "Soul Society", "faction_ar": "مجتمع الأرواح", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 950, "triangles": 1736, "min_z": 0.0881, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/09_Rukongai_Bandit.glb", "glb_name": "09_Rukongai_Bandit.glb", "glb_bytes": 120928, "fbx_bytes": 417324, "preview": "./soul_slayers/previews/09_Rukongai_Bandit.png", "accent": "#2dd4bf", "badge": "R6 · 1 Mat"}, {"slug": "10_Seated_Officer", "name_en": "Seated Officer", "name_ar": "ضابط مقعد (غوتيه 13)", "faction": "Soul Society", "faction_ar": "مجتمع الأرواح", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 1058, "triangles": 1964, "min_z": 0.0881, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/10_Seated_Officer.glb", "glb_name": "10_Seated_Officer.glb", "glb_bytes": 141984, "fbx_bytes": 422268, "preview": "./soul_slayers/previews/10_Seated_Officer.png", "accent": "#2dd4bf", "badge": "R6 · 1 Mat"}, {"slug": "11_Zero_Squad_Trial_Guardian", "name_en": "Zero Squad Trial Guardian", "name_ar": "حارس اختبار الفرقة صفر", "faction": "Zero Squad", "faction_ar": "الفرقة صفر", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 984, "triangles": 1820, "min_z": 0.0881, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/11_Zero_Squad_Trial_Guardian.glb", "glb_name": "11_Zero_Squad_Trial_Guardian.glb", "glb_bytes": 143484, "fbx_bytes": 418284, "preview": "./soul_slayers/previews/11_Zero_Squad_Trial_Guardian.png", "accent": "#e5b84b", "badge": "R6 · 1 Mat"}, {"slug": "12_Whispering_Ravager", "name_en": "Whispering Ravager", "name_ar": "المدمر الهامس (نخبة)", "faction": "Hollow Elite", "faction_ar": "هولو نخبوي", "rig_type": "R6_Combat", "is_boss": false, "materials": 1, "vertices": 944, "triangles": 1716, "min_z": 0.1115, "actions": ["Idle", "Walk", "Run"], "parts": ["Head_mesh", "LeftArm_mesh", "LeftLeg_mesh", "RightArm_mesh", "RightLeg_mesh", "RootPart", "Torso_mesh"], "motor6d": ["RootJoint", "Neck", "Right Shoulder", "Left Shoulder", "Right Hip", "Left Hip"], "glb_url": "./soul_slayers/glb/12_Whispering_Ravager.glb", "glb_name": "12_Whispering_Ravager.glb", "glb_bytes": 118260, "fbx_bytes": 418332, "preview": "./soul_slayers/previews/12_Whispering_Ravager.png", "accent": "#38bdf8", "badge": "R6 · 1 Mat"}]
+      },
+      v1: {
+        title: "الحزمة الأولى — NPCs (10 مجسمات)",
+        zip: "./bleach_roblox_npcs.zip",
+        zipLabel: "تحميل الحزمة الأولى (ZIP)",
+        totalTris: 31796,
+        items: [{"slug": "01_shinigami_trainee", "name_en": "Shinigami Trainee", "name_ar": "متدرب شينيغامي", "faction": "Soul Society", "faction_ar": "مجتمع الأرواح", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1590, "triangles": 3000, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/01_shinigami_trainee.glb", "glb_name": "01_shinigami_trainee.glb", "glb_bytes": 118892, "fbx_bytes": 0, "preview": "./renders/01_shinigami_trainee.png", "accent": "#d9a441", "badge": "مهمات / تدريب", "zone": "أكاديمية الشينيغامي"}, {"slug": "02_gotei_captain", "name_en": "Gotei 13 Captain", "name_ar": "قائد فرقة - غوتيه 13", "faction": "Soul Society", "faction_ar": "مجتمع الأرواح", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1918, "triangles": 3632, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/02_gotei_captain.glb", "glb_name": "02_gotei_captain.glb", "glb_bytes": 152532, "fbx_bytes": 0, "preview": "./renders/02_gotei_captain.png", "accent": "#e5e7eb", "badge": "زعيم فرقة", "zone": "مقر الغوتيه 13"}, {"slug": "03_gotei_lieutenant", "name_en": "Gotei 13 Lieutenant", "name_ar": "نائب قائد فرقة", "faction": "Soul Society", "faction_ar": "مجتمع الأرواح", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1826, "triangles": 3464, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/03_gotei_lieutenant.glb", "glb_name": "03_gotei_lieutenant.glb", "glb_bytes": 135756, "fbx_bytes": 0, "preview": "./renders/03_gotei_lieutenant.png", "accent": "#dc4a46", "badge": "مقاتل / مهمات", "zone": "ساحة التدريب"}, {"slug": "04_hollow_basic", "name_en": "Basic Hollow", "name_ar": "هولو عادي", "faction": "Hueco Mundo", "faction_ar": "هويكو موندو", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1648, "triangles": 3148, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/04_hollow_basic.glb", "glb_name": "04_hollow_basic.glb", "glb_bytes": 113312, "fbx_bytes": 0, "preview": "./renders/04_hollow_basic.png", "accent": "#ef4444", "badge": "عدو عادي", "zone": "صحراء هويكو موندو"}, {"slug": "05_menos_grande", "name_en": "Menos Grande", "name_ar": "مينوس غراندي (جيليان)", "faction": "Hueco Mundo", "faction_ar": "هويكو موندو", "rig_type": "Roblox Display", "is_boss": true, "materials": 0, "vertices": 948, "triangles": 1796, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/05_menos_grande.glb", "glb_name": "05_menos_grande.glb", "glb_bytes": 71996, "fbx_bytes": 0, "preview": "./renders/05_menos_grande.png", "accent": "#f59e0b", "badge": "بوس عالم", "zone": "فالق الغارغانتا"}, {"slug": "06_arrancar_espada", "name_en": "Arrancar Espada", "name_ar": "أرانكار / إسبادا", "faction": "Hueco Mundo", "faction_ar": "هويكو موندو", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1826, "triangles": 3484, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/06_arrancar_espada.glb", "glb_name": "06_arrancar_espada.glb", "glb_bytes": 135536, "fbx_bytes": 0, "preview": "./renders/06_arrancar_espada.png", "accent": "#cbd5e1", "badge": "بوس إسبادا", "zone": "قصر لاس نوتشيس"}, {"slug": "07_quincy_archer", "name_en": "Quincy Archer", "name_ar": "كوينشي - رامي سهام", "faction": "Wandenreich", "faction_ar": "الكوينشي", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1586, "triangles": 3008, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/07_quincy_archer.glb", "glb_name": "07_quincy_archer.glb", "glb_bytes": 123604, "fbx_bytes": 0, "preview": "./renders/07_quincy_archer.png", "accent": "#38bdf8", "badge": "مقاتل بعيد المدى", "zone": "برج الكوينشي"}, {"slug": "08_visored_fighter", "name_en": "Visored Fighter", "name_ar": "فايزورد", "faction": "Rogue", "faction_ar": "فايزورد / مستقل", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1850, "triangles": 3508, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/08_visored_fighter.glb", "glb_name": "08_visored_fighter.glb", "glb_bytes": 133332, "fbx_bytes": 0, "preview": "./renders/08_visored_fighter.png", "accent": "#eab308", "badge": "مدرب القناع", "zone": "المخزن السري"}, {"slug": "09_zanpakuto_merchant", "name_en": "Zanpakuto Merchant", "name_ar": "تاجر زانباكتو", "faction": "Merchant", "faction_ar": "تاجر", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1592, "triangles": 3008, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/09_zanpakuto_merchant.glb", "glb_name": "09_zanpakuto_merchant.glb", "glb_bytes": 124988, "fbx_bytes": 0, "preview": "./renders/09_zanpakuto_merchant.png", "accent": "#34d399", "badge": "تاجر أسلحة", "zone": "متجر الحلوى"}, {"slug": "10_soul_gate_sentinel", "name_en": "Soul Gate Sentinel", "name_ar": "حارس بوابة مجتمع الأرواح", "faction": "Soul Society", "faction_ar": "مجتمع الأرواح", "rig_type": "Roblox Display", "is_boss": false, "materials": 0, "vertices": 1974, "triangles": 3748, "min_z": 0.0, "actions": [], "parts": [], "motor6d": [], "glb_url": "./models/glb/10_soul_gate_sentinel.glb", "glb_name": "10_soul_gate_sentinel.glb", "glb_bytes": 147120, "fbx_bytes": 0, "preview": "./renders/10_soul_gate_sentinel.png", "accent": "#f59e0b", "badge": "حارس بوابة", "zone": "بوابة سيرييتي"}]
+      }
+    };
   </script>
 
   <script type="module">
@@ -706,326 +363,261 @@
     import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
     const gridEl = document.getElementById('npc-grid');
+    const animBar = document.getElementById('anim-bar');
     const canvasWrap = document.getElementById('canvas-wrap');
+    const loadingPill = document.getElementById('loading-pill');
     const fallbackBox = document.getElementById('fallback-box');
     const fallbackImg = document.getElementById('fallback-render');
-    const loadingPill = document.getElementById('loading-pill');
 
-    let selectedIndex = 0;
-    let currentFilter = 'all';
+    let packKey = 'ss';
+    let selIdx = 0;
     let autoRotate = true;
     let wireframe = false;
-    let lightMode = 0; // 0 studio, 1 night, 2 hueco mundo
     let currentModel = null;
-    let defaultCamPos = new THREE.Vector3(2.4, 2.1, 4.8);
-    let defaultTarget = new THREE.Vector3(0, 1.2, 0);
+    let mixer = null;
+    let actionsMap = {};
+    let clock = new THREE.Clock();
+    let defaultCam = new THREE.Vector3(2.4, 2.0, 4.9);
+    let defaultTgt = new THREE.Vector3(0, 1.2, 0);
 
-    // Three.js Setup
-    let renderer, scene, camera, controls, keyLight, fillLight, rimLight, hemiLight, floorRing, gridHelper;
-    let webglOk = true;
     const loader = new GLTFLoader();
-    const lightModes = [
-      { label: 'الإضاءة: استوديو', bg: 0x0f141e, hemi: 0.72, key: 2.0, keyCol: 0xffffff, fill: 0.9, fillCol: 0xbdd4ff, rim: 1.4, rimCol: 0xffe8c2 },
-      { label: 'الإضاءة: ليل سيرييتي', bg: 0x070a12, hemi: 0.35, key: 1.4, keyCol: 0xaad2ff, fill: 0.5, fillCol: 0x45608a, rim: 2.1, rimCol: 0xf4c66a },
-      { label: 'الإضاءة: هويكو موندو', bg: 0x101116, hemi: 0.48, key: 1.8, keyCol: 0xe6eefc, fill: 0.65, fillCol: 0x802a2a, rim: 2.2, rimCol: 0xff5a52 },
-    ];
+    let renderer, scene, camera, controls, floorRing;
+    let webglOk = true;
 
     try {
-      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
+      renderer = new THREE.WebGLRenderer({ antialias: true });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       renderer.outputColorSpace = THREE.SRGBColorSpace;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.08;
-      renderer.shadowMap.enabled = true;
-      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
       canvasWrap.appendChild(renderer.domElement);
 
       scene = new THREE.Scene();
-      scene.background = new THREE.Color(lightModes[0].bg);
-      scene.fog = new THREE.Fog(lightModes[0].bg, 12, 28);
+      scene.background = new THREE.Color(0x0f141e);
+      scene.fog = new THREE.Fog(0x0f141e, 14, 30);
 
       camera = new THREE.PerspectiveCamera(40, canvasWrap.clientWidth / Math.max(1, canvasWrap.clientHeight), 0.1, 60);
-      camera.position.copy(defaultCamPos);
-
       controls = new OrbitControls(camera, renderer.domElement);
       controls.enableDamping = true;
-      controls.dampingFactor = 0.06;
       controls.autoRotate = autoRotate;
-      controls.autoRotateSpeed = 1.4;
+      controls.autoRotateSpeed = 1.3;
       controls.maxPolarAngle = Math.PI * 0.495;
-      controls.minDistance = 2.0;
-      controls.maxDistance = 12.0;
-      controls.target.copy(defaultTarget);
 
-      // Lights
-      hemiLight = new THREE.HemisphereLight(0xdce6f5, 0x222630, lightModes[0].hemi);
-      scene.add(hemiLight);
+      scene.add(new THREE.HemisphereLight(0xe4ebf5, 0x202530, 0.95));
+      const key = new THREE.DirectionalLight(0xffffff, 1.9);
+      key.position.set(4, 6.5, 5);
+      scene.add(key);
+      const fill = new THREE.DirectionalLight(0xbcd4ff, 0.85);
+      fill.position.set(-4.5, 3, 2.5);
+      scene.add(fill);
+      const rim = new THREE.DirectionalLight(0xffe6ba, 1.2);
+      rim.position.set(-1.5, 4.5, -5);
+      scene.add(rim);
 
-      keyLight = new THREE.DirectionalLight(lightModes[0].keyCol, lightModes[0].key);
-      keyLight.position.set(4, 6.5, 5);
-      keyLight.castShadow = true;
-      keyLight.shadow.mapSize.set(1024, 1024);
-      keyLight.shadow.camera.near = 1;
-      keyLight.shadow.camera.far = 18;
-      keyLight.shadow.camera.left = -4;
-      keyLight.shadow.camera.right = 4;
-      keyLight.shadow.camera.top = 5;
-      keyLight.shadow.camera.bottom = -2;
-      keyLight.shadow.bias = -0.0005;
-      scene.add(keyLight);
-
-      fillLight = new THREE.DirectionalLight(lightModes[0].fillCol, lightModes[0].fill);
-      fillLight.position.set(-4.5, 3, 2.5);
-      scene.add(fillLight);
-
-      rimLight = new THREE.DirectionalLight(lightModes[0].rimCol, lightModes[0].rim);
-      rimLight.position.set(-1.5, 4.5, -5);
-      scene.add(rimLight);
-
-      // Pedestal floor
-      const floorGeo = new THREE.CircleGeometry(2.6, 48);
-      const floorMat = new THREE.MeshStandardMaterial({ color: 0x161c28, roughness: 0.78, metalness: 0.15 });
-      const floor = new THREE.Mesh(floorGeo, floorMat);
+      const floor = new THREE.Mesh(new THREE.CircleGeometry(2.8, 48), new THREE.MeshStandardMaterial({ color: 0x161c28, roughness: 0.8 }));
       floor.rotation.x = -Math.PI / 2;
-      floor.receiveShadow = true;
       scene.add(floor);
 
-      const ringGeo = new THREE.RingGeometry(1.55, 1.60, 48);
-      const ringMat = new THREE.MeshBasicMaterial({ color: 0xe5a93c, transparent: true, opacity: 0.45, side: THREE.DoubleSide });
-      floorRing = new THREE.Mesh(ringGeo, ringMat);
+      floorRing = new THREE.Mesh(new THREE.RingGeometry(1.55, 1.60, 48), new THREE.MeshBasicMaterial({ color: 0xe5a93c, transparent: true, opacity: 0.45, side: THREE.DoubleSide }));
       floorRing.rotation.x = -Math.PI / 2;
       floorRing.position.y = 0.004;
       scene.add(floorRing);
 
-      gridHelper = new THREE.GridHelper(16, 16, 0x2a3345, 0x19202e);
-      gridHelper.position.y = -0.002;
-      scene.add(gridHelper);
+      const grid = new THREE.GridHelper(16, 16, 0x2a3345, 0x19202e);
+      grid.position.y = -0.002;
+      scene.add(grid);
 
-      const resize = () => {
+      const onResize = () => {
         const w = canvasWrap.clientWidth || 640;
-        const h = canvasWrap.clientHeight || 460;
+        const h = canvasWrap.clientHeight || 455;
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
         renderer.setSize(w, h, false);
       };
-      window.addEventListener('resize', resize);
-      resize();
+      window.addEventListener('resize', onResize);
+      onResize();
 
-      const animate = () => {
-        requestAnimationFrame(animate);
+      const loop = () => {
+        requestAnimationFrame(loop);
+        const dt = clock.getDelta();
+        if (mixer) mixer.update(dt);
         controls.update();
         renderer.render(scene, camera);
       };
-      animate();
-    } catch (err) {
+      loop();
+    } catch (e) {
       webglOk = false;
-      console.warn('WebGL unavailable:', err);
       fallbackBox.style.display = 'flex';
     }
 
-    function base64ToArrayBuffer(b64) {
-      const bin = atob(b64);
-      const len = bin.length;
-      const bytes = new Uint8Array(len);
-      for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
-      return bytes.buffer;
-    }
-
-    function applyWireframe(model, enabled) {
-      if (!model) return;
-      model.traverse((obj) => {
-        if (obj.isMesh && obj.material) {
-          const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
-          mats.forEach((m) => { m.wireframe = enabled; });
+    function applyWireframe(m, on) {
+      if (!m) return;
+      m.traverse(o => {
+        if (o.isMesh && o.material) {
+          const arr = Array.isArray(o.material) ? o.material : [o.material];
+          arr.forEach(mat => { mat.wireframe = on; });
         }
       });
     }
 
-    function frameObject(obj) {
+    function frame(obj) {
       const box = new THREE.Box3().setFromObject(obj);
-      const size = box.getSize(new THREE.Vector3());
-      const center = box.getCenter(new THREE.Vector3());
-      // Place feet cleanly on floor
+      const sz = box.getSize(new THREE.Vector3());
+      const ctr = box.getCenter(new THREE.Vector3());
       obj.position.y -= box.min.y;
       box.setFromObject(obj);
-      box.getCenter(center);
-      const maxDim = Math.max(size.x, size.y, size.z);
-      const dist = Math.max(3.6, maxDim * 1.92);
-      defaultTarget.set(0, center.y * 0.96, 0);
-      defaultCamPos.set(dist * 0.48, center.y + dist * 0.16, dist * 0.96);
-      camera.position.copy(defaultCamPos);
-      controls.target.copy(defaultTarget);
+      box.getCenter(ctr);
+      const d = Math.max(3.8, Math.max(sz.x, sz.y, sz.z) * 1.88);
+      defaultTgt.set(0, ctr.y * 0.96, 0);
+      defaultCam.set(d * 0.48, ctr.y + d * 0.16, d * 0.96);
+      camera.position.copy(defaultCam);
+      controls.target.copy(defaultTgt);
       controls.update();
     }
 
-    function loadNpcModel(npc) {
-      fallbackImg.src = npc.render_src;
+    function playAnim(name) {
+      if (!mixer) return;
+      mixer.stopAllAction();
+      document.querySelectorAll('[data-anim]').forEach(b => b.classList.toggle('active', b.dataset.anim === name));
+      if (name === 'Rest') return;
+      const act = actionsMap[name];
+      if (act) act.reset().fadeIn(0.18).play();
+    }
+
+    function renderAnimButtons(clips) {
+      animBar.innerHTML = '';
+      if (!clips || !clips.length) return;
+      ['Rest', ...clips.map(c => c.name)].forEach(name => {
+        const btn = document.createElement('button');
+        btn.className = 'tbtn' + (name === 'Rest' ? ' active' : '');
+        btn.dataset.anim = name;
+        btn.textContent = name === 'Rest' ? 'ثابت' : name;
+        btn.addEventListener('click', () => playAnim(name));
+        animBar.appendChild(btn);
+      });
+    }
+
+    function selectItem(idx) {
+      const pack = PACKS[packKey];
+      selIdx = idx;
+      const it = pack.items[idx];
+      document.getElementById('stage-name').textContent = it.name_ar;
+      document.getElementById('stage-dot').style.background = it.accent;
+      document.getElementById('stage-poly').textContent = `${it.triangles.toLocaleString()} tris${it.materials ? ' · ' + it.materials + ' Mat' : ''}`;
+      document.getElementById('insp-id').textContent = `ASSET #${String(idx + 1).padStart(2, '0')}`;
+      document.getElementById('insp-status').textContent = packKey === 'ss' ? 'Blender PASS' : 'Exported';
+      document.getElementById('insp-ar').textContent = it.name_ar;
+      document.getElementById('insp-en').textContent = it.name_en;
+      document.getElementById('insp-faction').textContent = it.faction_ar;
+      document.getElementById('insp-rig').textContent = it.rig_type;
+      document.getElementById('insp-tris').textContent = it.triangles.toLocaleString();
+      document.getElementById('insp-mats').textContent = it.materials ? String(it.materials) : 'Multi';
+
+      const partsBox = document.getElementById('parts-box');
+      const motorBox = document.getElementById('motor-box');
+      if (it.parts && it.parts.length) {
+        partsBox.style.display = 'block';
+        document.getElementById('insp-parts').innerHTML = it.parts.map(p => `<span class="chip mono">${p}</span>`).join('');
+      } else partsBox.style.display = 'none';
+
+      if (it.motor6d && it.motor6d.length) {
+        motorBox.style.display = 'block';
+        document.getElementById('insp-motors').innerHTML = it.motor6d.map(m => `<span class="chip mono">${m}</span>`).join('');
+      } else motorBox.style.display = 'none';
+
+      const dlGlb = document.getElementById('btn-dl-glb');
+      dlGlb.href = it.glb_url;
+      dlGlb.setAttribute('download', it.glb_name);
+      document.getElementById('btn-dl-zip').href = pack.zip;
+
+      document.querySelectorAll('.card').forEach(c => c.classList.toggle('active', Number(c.dataset.idx) === idx));
+
+      fallbackImg.src = it.preview;
       if (!webglOk) return;
       loadingPill.style.display = 'block';
+      mixer = null;
+      actionsMap = {};
+      animBar.innerHTML = '';
 
-      const onLoaded = (gltf) => {
+      loader.load(it.glb_url, (gltf) => {
         loadingPill.style.display = 'none';
         fallbackBox.style.display = 'none';
         if (currentModel) scene.remove(currentModel);
         currentModel = gltf.scene;
-        currentModel.traverse((child) => {
-          if (child.isMesh) {
-            child.castShadow = true;
-            child.receiveShadow = true;
-          }
+        // Hide invisible RootPart proxy mesh in web viewer
+        currentModel.traverse(ch => {
+          if (ch.name === 'RootPart') ch.visible = false;
         });
         scene.add(currentModel);
         applyWireframe(currentModel, wireframe);
-        frameObject(currentModel);
-        if (floorRing) floorRing.material.color.set(npc.accent || '#e5a93c');
-      };
+        frame(currentModel);
+        if (floorRing) floorRing.material.color.set(it.accent || '#e5a93c');
 
-      const onErr = (e) => {
+        if (gltf.animations && gltf.animations.length) {
+          mixer = new THREE.AnimationMixer(currentModel);
+          gltf.animations.forEach(clip => {
+            actionsMap[clip.name] = mixer.clipAction(clip);
+          });
+          renderAnimButtons(gltf.animations);
+        }
+      }, undefined, () => {
         loadingPill.style.display = 'none';
-        console.error('GLB load failed:', e);
         fallbackBox.style.display = 'flex';
-      };
-
-      if (EMBEDDED && npc.glb_b64) {
-        const ab = base64ToArrayBuffer(npc.glb_b64);
-        loader.parse(ab, '', onLoaded, onErr);
-      } else {
-        loader.load(npc.glb_url, onLoaded, undefined, onErr);
-      }
-    }
-
-    function updateInspector(npc, idx) {
-      document.getElementById('stage-name').textContent = npc.name_ar;
-      document.getElementById('stage-dot').style.background = npc.accent;
-      document.getElementById('stage-poly').textContent = `${npc.triangles.toLocaleString()} tris · ${(npc.glb_bytes / 1024).toFixed(0)} KB`;
-      document.getElementById('insp-id').textContent = `NPC #${String(idx + 1).padStart(2, '0')}`;
-      document.getElementById('insp-faction').textContent = npc.faction_ar;
-      document.getElementById('insp-name-ar').textContent = npc.name_ar;
-      document.getElementById('insp-name-en').textContent = npc.name_en;
-      document.getElementById('insp-role').textContent = npc.role_ar;
-      document.getElementById('insp-tier').textContent = npc.tier;
-      document.getElementById('insp-hp').textContent = npc.hp.toLocaleString();
-      document.getElementById('insp-verts').textContent = npc.vertices.toLocaleString();
-      document.getElementById('insp-zone').textContent = npc.zone_ar;
-      document.getElementById('insp-dialogue').textContent = npc.dialogue;
-      document.getElementById('insp-filename').textContent = npc.glb;
-    }
-
-    function selectNpc(idx) {
-      selectedIndex = idx;
-      const npc = NPCS[idx];
-      updateInspector(npc, idx);
-      loadNpcModel(npc);
-      document.querySelectorAll('.npc-card').forEach((card) => {
-        card.classList.toggle('selected', Number(card.dataset.idx) === idx);
       });
     }
 
-    function renderGrid() {
-      gridEl.innerHTML = '';
-      NPCS.forEach((npc, idx) => {
-        const match =
-          currentFilter === 'all' ||
-          (currentFilter === 'Other' ? (npc.faction === 'Rogue' || npc.faction === 'Merchant') : npc.faction === currentFilter);
-        if (!match) return;
+    function renderPack(key) {
+      packKey = key;
+      const pack = PACKS[key];
+      document.querySelectorAll('.pack-tab').forEach(t => t.classList.toggle('active', t.dataset.pack === key));
+      document.getElementById('stat-count').textContent = String(pack.items.length);
+      document.getElementById('stat-tris').textContent = pack.totalTris.toLocaleString();
+      const topZip = document.getElementById('top-zip');
+      topZip.href = pack.zip;
+      topZip.textContent = pack.zipLabel;
+      document.getElementById('gal-title').textContent = pack.title;
 
+      gridEl.innerHTML = '';
+      pack.items.forEach((it, idx) => {
         const card = document.createElement('button');
         card.type = 'button';
-        card.className = 'npc-card' + (idx === selectedIndex ? ' selected' : '');
+        card.className = 'card' + (idx === 0 ? ' active' : '');
         card.dataset.idx = idx;
         card.innerHTML = `
-          <div class="card-thumb">
-            <span class="card-index mono">#${String(idx + 1).padStart(2, '0')}</span>
-            <img src="${npc.render_src}" alt="${npc.name_en}" loading="lazy" />
+          <div class="thumb">
+            <span class="idx mono">#${String(idx + 1).padStart(2, '0')}</span>
+            <img src="${it.preview}" alt="${it.name_en}" loading="lazy" />
           </div>
-          <div class="card-body">
-            <div class="title">${npc.name_ar}</div>
-            <div class="sub">
-              <span>${npc.faction_ar}</span>
-              <span class="mono">${(npc.glb_bytes / 1024).toFixed(0)}KB</span>
-            </div>
+          <div class="c-body">
+            <div class="c-title">${it.name_ar}</div>
+            <div class="c-sub"><span>${it.faction_ar}</span><span class="latin">${it.badge}</span></div>
           </div>
         `;
         card.addEventListener('click', () => {
-          selectNpc(idx);
-          if (window.innerWidth < 980) {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }
+          selectItem(idx);
+          if (window.innerWidth < 980) window.scrollTo({ top: 0, behavior: 'smooth' });
         });
         gridEl.appendChild(card);
       });
+      selectItem(0);
     }
 
-    // Controls
-    document.getElementById('btn-rotate').addEventListener('click', (e) => {
+    document.querySelectorAll('.pack-tab').forEach(t => t.addEventListener('click', () => renderPack(t.dataset.pack)));
+    document.getElementById('btn-rotate').addEventListener('click', e => {
       autoRotate = !autoRotate;
       if (controls) controls.autoRotate = autoRotate;
       e.currentTarget.classList.toggle('active', autoRotate);
     });
-
-    document.getElementById('btn-wire').addEventListener('click', (e) => {
+    document.getElementById('btn-wire').addEventListener('click', e => {
       wireframe = !wireframe;
       applyWireframe(currentModel, wireframe);
       e.currentTarget.classList.toggle('active', wireframe);
     });
-
-    document.getElementById('btn-light').addEventListener('click', (e) => {
-      lightMode = (lightMode + 1) % lightModes.length;
-      const m = lightModes[lightMode];
-      e.currentTarget.textContent = m.label;
-      if (scene) {
-        scene.background.setHex(m.bg);
-        scene.fog.color.setHex(m.bg);
-        hemiLight.intensity = m.hemi;
-        keyLight.intensity = m.key;
-        keyLight.color.setHex(m.keyCol);
-        fillLight.intensity = m.fill;
-        fillLight.color.setHex(m.fillCol);
-        rimLight.intensity = m.rim;
-        rimLight.color.setHex(m.rimCol);
-      }
-    });
-
     document.getElementById('btn-reset').addEventListener('click', () => {
-      if (camera && controls) {
-        camera.position.copy(defaultCamPos);
-        controls.target.copy(defaultTarget);
-        controls.update();
-      }
+      if (camera && controls) { camera.position.copy(defaultCam); controls.target.copy(defaultTgt); controls.update(); }
     });
 
-    document.getElementById('btn-download').addEventListener('click', () => {
-      const npc = NPCS[selectedIndex];
-      const a = document.createElement('a');
-      if (EMBEDDED && npc.glb_b64) {
-        const blob = new Blob([base64ToArrayBuffer(npc.glb_b64)], { type: 'model/gltf-binary' });
-        a.href = URL.createObjectURL(blob);
-        a.download = npc.glb;
-        document.body.appendChild(a);
-        a.click();
-        setTimeout(() => {
-          URL.revokeObjectURL(a.href);
-          a.remove();
-        }, 1200);
-      } else {
-        a.href = npc.glb_url;
-        a.download = npc.glb;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-      }
-    });
-
-    document.querySelectorAll('.filter-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        currentFilter = btn.dataset.faction;
-        document.querySelectorAll('.filter-btn').forEach((b) => b.classList.toggle('active', b === btn));
-        renderGrid();
-      });
-    });
-
-    renderGrid();
-    selectNpc(0);
+    renderPack('ss');
   </script>
 </body>
 </html>

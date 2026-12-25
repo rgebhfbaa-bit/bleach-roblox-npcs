@@ -1,0 +1,501 @@
+{
+  "project": "Soul Slayers",
+  "build": "Antigravity_Build",
+  "engine": "Blender 4.0.2",
+  "target": "Roblox Studio (R6)",
+  "model_count": 12,
+  "assets": [
+    {
+      "slug": "01_Fishbone_D",
+      "name_en": "Fishbone D",
+      "name_ar": "فيشبون دي",
+      "faction": "Hollow",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/01_Fishbone_D_albedo.png",
+      "vertices": 1132,
+      "triangles": 2056,
+      "min_z_meters": 0.1115,
+      "glb": "glb/01_Fishbone_D.glb",
+      "glb_bytes": 138752,
+      "fbx": "fbx/01_Fishbone_D.fbx",
+      "fbx_bytes": 423756,
+      "blend": "blend/01_Fishbone_D.blend",
+      "preview": "previews/01_Fishbone_D.png"
+    },
+    {
+      "slug": "02_Shrieker_Hollow",
+      "name_en": "Shrieker Hollow",
+      "name_ar": "شريكر هولو",
+      "faction": "Hollow",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/02_Shrieker_Hollow_albedo.png",
+      "vertices": 876,
+      "triangles": 1576,
+      "min_z_meters": 0.1115,
+      "glb": "glb/02_Shrieker_Hollow.glb",
+      "glb_bytes": 92072,
+      "fbx": "fbx/02_Shrieker_Hollow.fbx",
+      "fbx_bytes": 416476,
+      "blend": "blend/02_Shrieker_Hollow.blend",
+      "preview": "previews/02_Shrieker_Hollow.png"
+    },
+    {
+      "slug": "03_Adjuchas_Beast",
+      "name_en": "Adjuchas Beast",
+      "name_ar": "أدجوتشاس وحشي",
+      "faction": "Hollow",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/03_Adjuchas_Beast_albedo.png",
+      "vertices": 920,
+      "triangles": 1652,
+      "min_z_meters": 0.1115,
+      "glb": "glb/03_Adjuchas_Beast.glb",
+      "glb_bytes": 95964,
+      "fbx": "fbx/03_Adjuchas_Beast.fbx",
+      "fbx_bytes": 417452,
+      "blend": "blend/03_Adjuchas_Beast.blend",
+      "preview": "previews/03_Adjuchas_Beast.png"
+    },
+    {
+      "slug": "04_Gillian_Menos_Grande",
+      "name_en": "Gillian Menos Grande",
+      "name_ar": "جيليان مينوس غراندي (بوس)",
+      "faction": "Boss",
+      "rig_type": "R6_Boss_Articulated",
+      "is_boss": true,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Attack"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/04_Gillian_Menos_Grande_albedo.png",
+      "vertices": 756,
+      "triangles": 1396,
+      "min_z_meters": 0.0139,
+      "glb": "glb/04_Gillian_Menos_Grande.glb",
+      "glb_bytes": 119652,
+      "fbx": "fbx/04_Gillian_Menos_Grande.fbx",
+      "fbx_bytes": 409228,
+      "blend": "blend/04_Gillian_Menos_Grande.blend",
+      "preview": "previews/04_Gillian_Menos_Grande.png"
+    },
+    {
+      "slug": "05_Numeron_Arrancar",
+      "name_en": "Numeron Arrancar",
+      "name_ar": "نوميرون أرانكار",
+      "faction": "Arrancar",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/05_Numeron_Arrancar_albedo.png",
+      "vertices": 1094,
+      "triangles": 1996,
+      "min_z_meters": 0.0881,
+      "glb": "glb/05_Numeron_Arrancar.glb",
+      "glb_bytes": 136452,
+      "fbx": "fbx/05_Numeron_Arrancar.fbx",
+      "fbx_bytes": 423420,
+      "blend": "blend/05_Numeron_Arrancar.blend",
+      "preview": "previews/05_Numeron_Arrancar.png"
+    },
+    {
+      "slug": "06_Fraccion_Elite",
+      "name_en": "Fraccion Elite",
+      "name_ar": "فراسيون نخبوي",
+      "faction": "Arrancar",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/06_Fraccion_Elite_albedo.png",
+      "vertices": 1026,
+      "triangles": 1904,
+      "min_z_meters": 0.0881,
+      "glb": "glb/06_Fraccion_Elite.glb",
+      "glb_bytes": 138284,
+      "fbx": "fbx/06_Fraccion_Elite.fbx",
+      "fbx_bytes": 421180,
+      "blend": "blend/06_Fraccion_Elite.blend",
+      "preview": "previews/06_Fraccion_Elite.png"
+    },
+    {
+      "slug": "07_Sternritter_Elite",
+      "name_en": "Sternritter Elite",
+      "name_ar": "شتيرنريتر نخبوي",
+      "faction": "Quincy",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/07_Sternritter_Elite_albedo.png",
+      "vertices": 900,
+      "triangles": 1668,
+      "min_z_meters": 0.1035,
+      "glb": "glb/07_Sternritter_Elite.glb",
+      "glb_bytes": 128516,
+      "fbx": "fbx/07_Sternritter_Elite.fbx",
+      "fbx_bytes": 416140,
+      "blend": "blend/07_Sternritter_Elite.blend",
+      "preview": "previews/07_Sternritter_Elite.png"
+    },
+    {
+      "slug": "08_Visored_Elite",
+      "name_en": "Visored Elite",
+      "name_ar": "فايزورد نخبوي",
+      "faction": "Visored",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/08_Visored_Elite_albedo.png",
+      "vertices": 1158,
+      "triangles": 2148,
+      "min_z_meters": 0.0881,
+      "glb": "glb/08_Visored_Elite.glb",
+      "glb_bytes": 146280,
+      "fbx": "fbx/08_Visored_Elite.fbx",
+      "fbx_bytes": 425980,
+      "blend": "blend/08_Visored_Elite.blend",
+      "preview": "previews/08_Visored_Elite.png"
+    },
+    {
+      "slug": "09_Rukongai_Bandit",
+      "name_en": "Rukongai Bandit",
+      "name_ar": "قاطع طريق روكونغاي",
+      "faction": "Soul Society",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/09_Rukongai_Bandit_albedo.png",
+      "vertices": 950,
+      "triangles": 1736,
+      "min_z_meters": 0.0881,
+      "glb": "glb/09_Rukongai_Bandit.glb",
+      "glb_bytes": 120928,
+      "fbx": "fbx/09_Rukongai_Bandit.fbx",
+      "fbx_bytes": 417324,
+      "blend": "blend/09_Rukongai_Bandit.blend",
+      "preview": "previews/09_Rukongai_Bandit.png"
+    },
+    {
+      "slug": "10_Seated_Officer",
+      "name_en": "Seated Officer",
+      "name_ar": "ضابط مقعد (غوتيه 13)",
+      "faction": "Soul Society",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/10_Seated_Officer_albedo.png",
+      "vertices": 1058,
+      "triangles": 1964,
+      "min_z_meters": 0.0881,
+      "glb": "glb/10_Seated_Officer.glb",
+      "glb_bytes": 141984,
+      "fbx": "fbx/10_Seated_Officer.fbx",
+      "fbx_bytes": 422268,
+      "blend": "blend/10_Seated_Officer.blend",
+      "preview": "previews/10_Seated_Officer.png"
+    },
+    {
+      "slug": "11_Zero_Squad_Trial_Guardian",
+      "name_en": "Zero Squad Trial Guardian",
+      "name_ar": "حارس اختبار الفرقة صفر",
+      "faction": "Zero Squad",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/11_Zero_Squad_Trial_Guardian_albedo.png",
+      "vertices": 984,
+      "triangles": 1820,
+      "min_z_meters": 0.0881,
+      "glb": "glb/11_Zero_Squad_Trial_Guardian.glb",
+      "glb_bytes": 143484,
+      "fbx": "fbx/11_Zero_Squad_Trial_Guardian.fbx",
+      "fbx_bytes": 418284,
+      "blend": "blend/11_Zero_Squad_Trial_Guardian.blend",
+      "preview": "previews/11_Zero_Squad_Trial_Guardian.png"
+    },
+    {
+      "slug": "12_Whispering_Ravager",
+      "name_en": "Whispering Ravager",
+      "name_ar": "المدمر الهامس (نخبة)",
+      "faction": "Hollow Elite",
+      "rig_type": "R6_Combat",
+      "is_boss": false,
+      "parts": [
+        "Head_mesh",
+        "LeftArm_mesh",
+        "LeftLeg_mesh",
+        "RightArm_mesh",
+        "RightLeg_mesh",
+        "RootPart",
+        "Torso_mesh"
+      ],
+      "motor6d_joints": [
+        "RootJoint",
+        "Neck",
+        "Right Shoulder",
+        "Left Shoulder",
+        "Right Hip",
+        "Left Hip"
+      ],
+      "actions": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "material_count": 1,
+      "texture_file": "textures/12_Whispering_Ravager_albedo.png",
+      "vertices": 944,
+      "triangles": 1716,
+      "min_z_meters": 0.1115,
+      "glb": "glb/12_Whispering_Ravager.glb",
+      "glb_bytes": 118260,
+      "fbx": "fbx/12_Whispering_Ravager.fbx",
+      "fbx_bytes": 418332,
+      "blend": "blend/12_Whispering_Ravager.blend",
+      "preview": "previews/12_Whispering_Ravager.png"
+    }
+  ]
+}

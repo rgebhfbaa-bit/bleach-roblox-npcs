@@ -1,0 +1,668 @@
+{
+  "engine": "Blender 4.0.2 (Headless Automated Validation)",
+  "roblox_studio_tested": false,
+  "roblox_studio_note": "Roblox Studio is not available in this Linux VM environment. Use roblox_scripts/roblox_setup_r6_motor6d.luau to wire Motor6D joints and verify in Studio.",
+  "total": 12,
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "slug": "01_Fishbone_D",
+      "status": "PASS",
+      "triangles": 2056,
+      "materials": 1,
+      "rest_min_z": 0.1115,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1264,
+            -0.0226,
+            0.1264
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            0.002,
+            0.002,
+            0.002
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1115,
+            0.1169,
+            0.1264
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.1115"
+      ]
+    },
+    {
+      "slug": "02_Shrieker_Hollow",
+      "status": "PASS",
+      "triangles": 1576,
+      "materials": 1,
+      "rest_min_z": 0.1115,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1264,
+            -0.0226,
+            0.1264
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            0.002,
+            0.002,
+            0.002
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1115,
+            0.1169,
+            0.1264
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.1115"
+      ]
+    },
+    {
+      "slug": "03_Adjuchas_Beast",
+      "status": "PASS",
+      "triangles": 1652,
+      "materials": 1,
+      "rest_min_z": 0.1115,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1264,
+            -0.0226,
+            0.1264
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            0.002,
+            0.002,
+            0.002
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1115,
+            0.1169,
+            0.1264
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.1115"
+      ]
+    },
+    {
+      "slug": "04_Gillian_Menos_Grande",
+      "status": "PASS",
+      "triangles": 1396,
+      "materials": 1,
+      "rest_min_z": 0.0139,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.42,
+          "leg_min_z_samples": [
+            0.0241,
+            -0.0214,
+            0.0241
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.28,
+          "leg_min_z_samples": [
+            -0.0168,
+            -0.0168,
+            -0.0168
+          ],
+          "animated": true
+        },
+        "Attack": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 1.15,
+          "leg_min_z_samples": [
+            0.0139,
+            0.0174,
+            0.0241
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "slug": "05_Numeron_Arrancar",
+      "status": "PASS",
+      "triangles": 1996,
+      "materials": 1,
+      "rest_min_z": 0.0881,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0738,
+            -0.044,
+            0.0738
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            -0.0205,
+            -0.0327,
+            -0.0205
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0881,
+            0.0652,
+            0.0738
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.0881"
+      ]
+    },
+    {
+      "slug": "06_Fraccion_Elite",
+      "status": "PASS",
+      "triangles": 1904,
+      "materials": 1,
+      "rest_min_z": 0.0881,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0738,
+            -0.044,
+            0.0738
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            -0.0205,
+            -0.0327,
+            -0.0205
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0881,
+            0.0652,
+            0.0738
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.0881"
+      ]
+    },
+    {
+      "slug": "07_Sternritter_Elite",
+      "status": "PASS",
+      "triangles": 1668,
+      "materials": 1,
+      "rest_min_z": 0.1035,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0889,
+            -0.0355,
+            0.0889
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            -0.0095,
+            -0.0228,
+            -0.0095
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1035,
+            0.0799,
+            0.0889
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.1035"
+      ]
+    },
+    {
+      "slug": "08_Visored_Elite",
+      "status": "PASS",
+      "triangles": 2148,
+      "materials": 1,
+      "rest_min_z": 0.0881,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0738,
+            -0.044,
+            0.0738
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            -0.0205,
+            -0.0327,
+            -0.0205
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0881,
+            0.0652,
+            0.0738
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.0881"
+      ]
+    },
+    {
+      "slug": "09_Rukongai_Bandit",
+      "status": "PASS",
+      "triangles": 1736,
+      "materials": 1,
+      "rest_min_z": 0.0881,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0738,
+            -0.044,
+            0.0738
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            -0.0205,
+            -0.0327,
+            -0.0205
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0881,
+            0.0652,
+            0.0738
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.0881"
+      ]
+    },
+    {
+      "slug": "10_Seated_Officer",
+      "status": "PASS",
+      "triangles": 1964,
+      "materials": 1,
+      "rest_min_z": 0.0881,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0738,
+            -0.044,
+            0.0738
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            -0.0205,
+            -0.0327,
+            -0.0205
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0881,
+            0.0652,
+            0.0738
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.0881"
+      ]
+    },
+    {
+      "slug": "11_Zero_Squad_Trial_Guardian",
+      "status": "PASS",
+      "triangles": 1820,
+      "materials": 1,
+      "rest_min_z": 0.0881,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0738,
+            -0.044,
+            0.0738
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            -0.0205,
+            -0.0327,
+            -0.0205
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.0881,
+            0.0652,
+            0.0738
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.0881"
+      ]
+    },
+    {
+      "slug": "12_Whispering_Ravager",
+      "status": "PASS",
+      "triangles": 1716,
+      "materials": 1,
+      "rest_min_z": 0.1115,
+      "actions_tested": {
+        "Idle": {
+          "frames": [
+            1,
+            15,
+            30
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1264,
+            -0.0226,
+            0.1264
+          ],
+          "animated": true
+        },
+        "Walk": {
+          "frames": [
+            1,
+            12,
+            24
+          ],
+          "max_rotation_rad": 0.55,
+          "leg_min_z_samples": [
+            0.002,
+            0.002,
+            0.002
+          ],
+          "animated": true
+        },
+        "Run": {
+          "frames": [
+            1,
+            9,
+            18
+          ],
+          "max_rotation_rad": 0.85,
+          "leg_min_z_samples": [
+            0.1115,
+            0.1169,
+            0.1264
+          ],
+          "animated": true
+        }
+      },
+      "errors": [],
+      "warnings": [
+        "Model floating slightly above ground: min_z=0.1115"
+      ]
+    }
+  ]
+}
